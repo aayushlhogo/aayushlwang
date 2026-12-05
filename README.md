@@ -7,11 +7,11 @@
 
 ---
 
-- 🌐 **Portfolio Website:** [aayushgurung.vercel.app](https://aayushgurung.vercel.app) 
+- 🌐 **Portfolio Website:** [aayush-gurung.com.np](https://aayush-gurung.com.np) 
 - 🔭 **I’m currently working on:** Full-stack web applications and scalable backend architectures.
 - 🌱 **I’m currently learning:** Advanced system design, database optimization, and API security.
 - 👯 **I’m looking to collaborate on:** Open-source web projects and modern backend services.
-- 📫 **How to reach me:** [nabin.laghey.official@gmail.com](mailto:nabin.laghey.official@gmail.com)
+- 📫 **How to reach me:** [aayushgurung.dev@gmail.com](mailto:nabin.laghey.official@gmail.com)
 
 ---
 
